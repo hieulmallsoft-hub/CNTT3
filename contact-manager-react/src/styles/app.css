@@ -1,0 +1,15 @@
+.page-wrap {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.title-box {
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.card {
+  border: 1px solid #dee2e6;
+}

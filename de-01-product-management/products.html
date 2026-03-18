@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quan ly san pham</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <section class="panel">
+      <div class="panel-header">
+        <h1>Product Management</h1>
+        <a class="btn btn-primary" href="add-product.html">+ Them san pham</a>
+      </div>
+
+      <p id="notice" class="notice" aria-live="polite"></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Ten san pham</th>
+              <th>Danh muc</th>
+              <th>Gia</th>
+              <th>Ton kho</th>
+              <th>Hanh dong</th>
+            </tr>
+          </thead>
+          <tbody id="productTableBody"></tbody>
+        </table>
+      </div>
+
+      <p id="emptyState" class="empty-state">Chua co san pham nao. Nhan "Them san pham" de bat dau.</p>
+      <p id="tableSummary" class="table-summary"></p>
+    </section>
+  </main>
+
+  <script src="products.js"></script>
+</body>
+</html>

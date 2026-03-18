@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Them/Sua san pham</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <section class="panel">
+      <div class="panel-header">
+        <h1 id="formTitle">Them san pham</h1>
+        <a class="btn btn-ghost" href="products.html">Xem danh sach</a>
+      </div>
+      <p class="subtext">Nhap dung thong tin va luu vao Local Storage.</p>
+
+      <form id="productForm" novalidate>
+        <div class="grid">
+          <div class="field">
+            <label for="name">Ten san pham</label>
+            <input id="name" name="name" type="text" placeholder="Vi du: Apple iPhone 15">
+            <small id="nameError" class="error-text"></small>
+          </div>
+
+          <div class="field">
+            <label for="price">Gia san pham</label>
+            <input id="price" name="price" type="number" min="0" step="0.01" placeholder="Vi du: 25000000">
+            <small id="priceError" class="error-text"></small>
+          </div>
+
+          <div class="field full">
+            <label for="description">Mo ta san pham</label>
+            <textarea id="description" name="description" rows="4" placeholder="Mo ta ngan ve san pham"></textarea>
+            <small id="descriptionError" class="error-text"></small>
+          </div>
+
+          <div class="field">
+            <label for="category">Danh muc</label>
+            <select id="category" name="category">
+              <option value="">-- Chon danh muc --</option>
+              <option value="Console">Console</option>
+              <option value="PC/Desktop">PC/Desktop</option>
+              <option value="Smartphone">Smartphone</option>
+              <option value="TV/Monitor">TV/Monitor</option>
+              <option value="Phu kien">Phu kien</option>
+            </select>
+            <small id="categoryError" class="error-text"></small>
+          </div>
+
+          <div class="field">
+            <label for="stock">So luong ton kho</label>
+            <input id="stock" name="stock" type="number" min="0" step="1" placeholder="Vi du: 5">
+            <small id="stockError" class="error-text"></small>
+          </div>
+
+          <div class="field">
+            <label for="adminPassword">Mat khau quan tri</label>
+            <input id="adminPassword" name="adminPassword" type="password" placeholder="It nhat 6 ky tu">
+            <small id="adminPasswordError" class="error-text"></small>
+          </div>
+
+          <div class="field">
+            <label for="confirmPassword">Xac nhan mat khau</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Nhap lai mat khau">
+            <small id="confirmPasswordError" class="error-text"></small>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="saveButton" class="btn btn-primary">Luu san pham</button>
+          <button type="reset" id="resetButton" class="btn btn-secondary">Huy</button>
+        </div>
+      </form>
+
+      <p id="formMessage" class="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="add-product.js"></script>
+</body>
+</html>
